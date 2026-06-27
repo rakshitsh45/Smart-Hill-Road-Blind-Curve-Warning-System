@@ -55,7 +55,7 @@ README.md
 
 ## 📄 Project Report
 
-The complete project report is available in **Project_Report.pdf**.
+The complete project report is available in **Project Report.pdf**.
 
 ## 👨‍💻 Author
 
